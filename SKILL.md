@@ -18,8 +18,9 @@ Companion for identity-only exploration: [logo-design-skill](https://github.com/
 | **one_shot** (default) | “logo for this repo”, theme file present | Skip concept pause; **ask kit tier once** if not stated (default `lite`) |
 | **explore** | “directions”, “concepts”, “three options”, empty brand | Stop after concept summary; require pick + kit tier |
 | **mark_only** | User supplies `assets/brand-mark.svg` | Skip concepting for column-1; still run kit + 4 assets |
+| **family** | “one theme”, “unify my icons”, many repos/roster/site catalog | Audit → family brief (grammar + metaphor table) → **one** checkpoint → batch per product |
 
-Checkpoint rules: [references/process.md](references/process.md). **Base vs additional outputs:** [references/deliverables.md](references/deliverables.md). Kit tiers: [references/brand-kit-tiers.md](references/brand-kit-tiers.md). **Strategy, metaphor, visual mode, and board rhythm (before concepts; for any board):** [references/brand-strategy-and-board.md](references/brand-strategy-and-board.md).
+Checkpoint rules: [references/process.md](references/process.md). **Base vs additional outputs:** [references/deliverables.md](references/deliverables.md). Kit tiers: [references/brand-kit-tiers.md](references/brand-kit-tiers.md). **Strategy, metaphor, visual mode, and board rhythm (before concepts; for any board):** [references/brand-strategy-and-board.md](references/brand-strategy-and-board.md). **Roster → audit → family grammar → batch:** [references/family-kit.md](references/family-kit.md).
 
 ## Phase 0: Learn context (always)
 
@@ -94,7 +95,7 @@ Optional: if the thread will span sessions, summarize decisions in chat (wordmar
 5. **Semantic red/green hunks** — only when column 3 mode is `diff-hunks`; otherwise use accent/muted hierarchy without `-`/`+` rows.
 6. **Pill width** — `chars × 7.2 + 32`; ≥24px gutter before column 3 (`x=456`).
 7. **Library samples** — study `library/svg/` via search; optional copies under `assets/kit/library-samples/` for concept/tiles collages only — never paste library art into the four deliverables ([references/banner-column-3.md](references/banner-column-3.md), [library/TRADEMARKS.md](library/TRADEMARKS.md)).
-8. **Render + visually inspect** — mandatory `render_qa.py` paths before done. Applies to boards and print surfaces (letterhead) too: render, read the PNG, then claim done.
+8. **Render + visually inspect** — mandatory `render_qa.py` paths before done. Applies to boards and print surfaces (letterhead) too: render, read the PNG, then claim done. In **family** mode, `family_audit.py` runs before any drawing and `family_board.py` is the coherence proof before export — [references/family-kit.md](references/family-kit.md).
 9. **Final-asset precedence + replica fidelity** — an approved `final/` asset or liked attachment is the source of truth; replicate its geometry and animation faithfully, never silently substitute a similar mark or a different motion ([references/brand-strategy-and-board.md](references/brand-strategy-and-board.md) §7).
 10. **Brand name ≠ legal name** — logos and public surfaces carry the brand name only; a legal entity name (e.g. `PT. …`) appears only as a small line on formal print (letterhead, invoice) and is read from a user document, never invented (§9 there).
 
@@ -226,6 +227,7 @@ Details: [references/xml-and-qa-gate.md](references/xml-and-qa-gate.md). **Read*
 ## Done when
 
 - Context sources cited in brief; no invented palette, copy, contact, or legal name. Strategy + core metaphor recorded (explore/full/board); approved-asset source recorded, or `none — drafting fresh`.
+- **family** mode: `family-roster.json` + audit artifacts exist, every repo read (remote-only entries cloned or flagged), grammar + per-product metaphors approved at checkpoint, `family-board.svg` rendered and inspected, site icons exported — [references/family-kit.md](references/family-kit.md).
 - Board/presentation artifacts (when shipped) follow the rhythm and panel discipline in [references/brand-strategy-and-board.md](references/brand-strategy-and-board.md) §4; lockup taste checkpoint recorded when a secondary-word lockup was iterated.
 - Four assets pass `svg_audit_repo_logo.py` and visual PNG QA.
 - README contains `assets/logo-animated.svg` and `assets/icon.svg`.

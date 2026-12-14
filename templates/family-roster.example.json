@@ -1,0 +1,18 @@
+{
+  "family": "Studio Name",
+  "products": [
+    {
+      "id": "product-one",
+      "name": "Product One",
+      "repo": "/abs/path/to/repo-one",
+      "site_icon": "/abs/path/to/site/public/products/product-one-icon.svg",
+      "character": "one-line metaphor note (optional at audit time)"
+    },
+    {
+      "id": "product-two",
+      "name": "Product Two",
+      "repo": "git@github.com:org/repo-two.git",
+      "site_icon": "/abs/path/to/site/public/products/product-two-icon.svg"
+    }
+  ]
+}
