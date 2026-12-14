@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" width="520" height="240" role="img" aria-label="Logo Kit SVG icon wordmark">
+  <rect width="520" height="240" fill="#f0e7d6"/>
+  <g transform="translate(36 52) scale(0.265)">  <g transform="translate(106 106) scale(0.586)">
+    <defs><linearGradient id="sqg4d9a8f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dbebe6"/><stop offset="1" stop-color="#aab9b4"/></linearGradient></defs>
+    <path class="pop" d="M150 0H384L512 128V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg4d9a8f)"/>
+    <path class="pop d2" d="M384 0L512 128H384Z" fill="#d15a3e"/>
+    <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
+    <g>
+      <circle class="draw d3" cx="250" cy="280" r="104" fill="none" stroke="#3f8f82" stroke-width="34" style="--l:655"/>
+      <circle class="pop d4" cx="250" cy="280" r="34" fill="#3f8f82"/>
+      <circle class="pop d4" cx="250" cy="176" r="26" fill="#3f8f82"/>
+    </g>
+    </g>
+  </g></g>
+  <text class="word" x="168" y="112" font-family="system-ui,sans-serif" font-size="40" font-weight="650" fill="#1a1610">logo-kit-svg</text>
+  <text class="tag" x="168" y="150" font-family="system-ui,sans-serif" font-size="15" fill="#7a6d57">Four SVG files from repo colors.</text>
+  <rect class="rule" x="168" y="170" width="110" height="5" rx="2.5" fill="#d4e7e1"/>
+</svg>
