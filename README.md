@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="examples/logo-kit-svg/logo-animated.svg" alt="Logo Kit SVG — plain, then it moves" width="100%" />
+  <img src="assets/logo-animated.svg" alt="Logo Kit SVG — plain, then it moves" width="100%" />
 </p>
 
-# <img src="examples/logo-kit-svg/icon.svg" alt="" width="28" height="28" align="top" /> Logo Kit SVG
+# <img src="assets/icon.svg" alt="" width="28" height="28" align="top" /> Logo Kit SVG
 
 Agent skill that ships a **four-file SVG brand system** (icon + README banner, static + animated) plus an optional **tiered brand kit** (`lite` / `medium` / `full`). Workflow: brief → research (`search_library` / `search_examples`) → concepts → checkpoint (explore mode) → kit → four README assets → **script QA**. Colors come from the project's **real** theme tokens, not an invented palette.
 
