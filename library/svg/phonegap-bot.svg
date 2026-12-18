@@ -47,12 +47,12 @@
 <path fill-rule="evenodd" clip-rule="evenodd" d="M65.9804 38.255L73.9985 42.2158L76.6068 40.8633L68.6853 36.9026L65.9804 38.255Z" fill="#676767" stroke="#333333"/>
 <path fill-rule="evenodd" clip-rule="evenodd" d="M60.7638 48.785L63.3721 47.5292L68.6853 44.8243L60.7638 40.8635V48.785Z" fill="#333333" stroke="#333333"/>
 <path fill-rule="evenodd" clip-rule="evenodd" d="M60.7638 40.8635L68.6853 44.8243L71.2936 43.5684L63.3721 39.6077L60.7638 40.8635Z" fill="#676767" stroke="#333333"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M118.919 101.724V117.567L137.467 108.293V92.4497L118.919 101.724Z" fill="#36A3C9" stroke="#010101"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M132.154 105.684V95.1545L118.919 101.724V112.35L132.154 105.684Z" fill="#50C8EC"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M118.919 101.724V117.567L137.467 108.293V92.4497L118.919 101.724Z" fill="#00ff90" stroke="#010101"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M132.154 105.684V95.1545L118.919 101.724V112.35L132.154 105.684Z" fill="#3dffa5"/>
 <path fill-rule="evenodd" clip-rule="evenodd" d="M137.467 108.293V92.4497L124.232 99.1154L118.919 101.724" fill="url(#paint17_linear_2_14775)"/>
 <path fill-rule="evenodd" clip-rule="evenodd" d="M118.919 101.724V117.567L137.467 108.293V92.4497L118.919 101.724Z" stroke="#333333"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M153.31 84.5284V100.371L171.858 91.194V75.2544L153.31 84.5284Z" fill="#36A3C9" stroke="#010101"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M166.545 88.489V77.9592L153.31 84.5283V95.1547L166.545 88.489Z" fill="#50C8EC"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M153.31 84.5284V100.371L171.858 91.194V75.2544L153.31 84.5284Z" fill="#00ff90" stroke="#010101"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M166.545 88.489V77.9592L153.31 84.5283V95.1547L166.545 88.489Z" fill="#3dffa5"/>
 <path fill-rule="evenodd" clip-rule="evenodd" d="M171.858 91.194V75.2544L158.623 81.9201L153.31 84.5284" fill="url(#paint18_linear_2_14775)"/>
 <path fill-rule="evenodd" clip-rule="evenodd" d="M153.31 84.5284V100.371L171.858 91.194V75.2544L153.31 84.5284Z" stroke="#333333"/>
 <path fill-rule="evenodd" clip-rule="evenodd" d="M76.6068 93.8021V62.0195L34.2943 40.8633V83.1757L87.1366 109.645V151.958L97.763 157.271V114.958L108.293 120.272V109.645L76.6068 93.8021Z" fill="url(#paint19_linear_2_14775)" stroke="#333333"/>
@@ -157,14 +157,14 @@
 <stop offset="1" stop-color="#F3F3F3"/>
 </linearGradient>
 <linearGradient id="paint17_linear_2_14775" x1="135.933" y1="91.6033" x2="129.279" y2="107.399" gradientUnits="userSpaceOnUse">
-<stop stop-color="#FDFEFF" stop-opacity="0"/>
-<stop offset="0.9104" stop-color="#FDFEFF" stop-opacity="0.9104"/>
-<stop offset="1" stop-color="#FDFEFF"/>
+<stop stop-color="#fdffff" stop-opacity="0"/>
+<stop offset="0.9104" stop-color="#fdffff" stop-opacity="0.9104"/>
+<stop offset="1" stop-color="#fdffff"/>
 </linearGradient>
 <linearGradient id="paint18_linear_2_14775" x1="170.318" y1="74.411" x2="163.591" y2="90.186" gradientUnits="userSpaceOnUse">
-<stop stop-color="#FDFEFF" stop-opacity="0"/>
-<stop offset="0.9104" stop-color="#FDFEFF" stop-opacity="0.9104"/>
-<stop offset="1" stop-color="#FDFEFF"/>
+<stop stop-color="#fdffff" stop-opacity="0"/>
+<stop offset="0.9104" stop-color="#fdffff" stop-opacity="0.9104"/>
+<stop offset="1" stop-color="#fdffff"/>
 </linearGradient>
 <linearGradient id="paint19_linear_2_14775" x1="25.024" y1="50.1512" x2="133.569" y2="94.0135" gradientUnits="userSpaceOnUse">
 <stop stop-color="#E6E6E5"/>

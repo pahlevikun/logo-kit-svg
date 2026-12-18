@@ -16,13 +16,13 @@
 <stop offset="0.13" stop-color="#70A333"/>
 <stop offset="0.34" stop-color="#559332"/>
 <stop offset="0.58" stop-color="#277B2F"/>
-<stop offset="0.86" stop-color="#005F27"/>
-<stop offset="1" stop-color="#005020"/>
+<stop offset="0.86" stop-color="#1b5f00"/>
+<stop offset="1" stop-color="#185000"/>
 </linearGradient>
 <linearGradient id="paint2_linear_2_14653" x1="88.1917" y1="101.035" x2="162.516" y2="273.315" gradientUnits="userSpaceOnUse">
 <stop stop-color="#79AB35"/>
 <stop offset="0.53" stop-color="#7CBA3D"/>
-<stop offset="1" stop-color="#00AA4B"/>
+<stop offset="1" stop-color="#2baa00"/>
 </linearGradient>
 <clipPath id="clip0_2_14653">
 <rect width="256" height="388" fill="white"/>

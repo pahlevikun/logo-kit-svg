@@ -11,9 +11,9 @@
 <stop offset="1" stop-color="#D8EE61"/>
 </linearGradient>
 <linearGradient id="paint1_linear_2_14436" x1="171.417" y1="177.732" x2="82.6036" y2="244.132" gradientUnits="userSpaceOnUse">
-<stop stop-color="#98C9EA"/>
-<stop offset="0.688649" stop-color="#026FB2"/>
-<stop offset="1" stop-color="#086EB6"/>
+<stop stop-color="#83ffdb"/>
+<stop offset="0.688649" stop-color="#00b47b"/>
+<stop offset="1" stop-color="#00be89"/>
 </linearGradient>
 <linearGradient id="paint2_linear_2_14436" x1="0.119385" y1="25.2236" x2="115.057" y2="128.362" gradientUnits="userSpaceOnUse">
 <stop stop-color="#D73721"/>

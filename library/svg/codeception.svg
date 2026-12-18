@@ -4,9 +4,9 @@
 </g>
 <defs>
 <radialGradient id="paint0_radial_2_14270" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(99.0628 100.303) scale(112.073 82.9946)">
-<stop stop-color="#20A4C1"/>
-<stop offset="0.488799" stop-color="#008490"/>
-<stop offset="1" stop-color="#1FA4BF"/>
+<stop stop-color="#00e16d"/>
+<stop offset="0.488799" stop-color="#009038"/>
+<stop offset="1" stop-color="#00de69"/>
 </radialGradient>
 <clipPath id="clip0_2_14270">
 <rect width="256" height="190" fill="white"/>

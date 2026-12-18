@@ -8,24 +8,24 @@
 </g>
 <defs>
 <linearGradient id="paint0_linear_2_15328" x1="138.106" y1="308.977" x2="207.252" y2="317.864" gradientUnits="userSpaceOnUse">
-<stop stop-color="#1A7D75"/>
-<stop offset="1" stop-color="#1A8864"/>
+<stop stop-color="#009722"/>
+<stop offset="1" stop-color="#04a200"/>
 </linearGradient>
 <linearGradient id="paint1_linear_2_15328" x1="8.87092" y1="121.28" x2="-26.2398" y2="213.596" gradientUnits="userSpaceOnUse">
-<stop offset="0.0129262" stop-color="#168A81"/>
-<stop offset="1" stop-color="#31A97F"/>
+<stop offset="0.0129262" stop-color="#00a024"/>
+<stop offset="1" stop-color="#0ed604"/>
 </linearGradient>
 <linearGradient id="paint2_linear_2_15328" x1="60.1971" y1="130.167" x2="91.6481" y2="177.854" gradientUnits="userSpaceOnUse">
-<stop stop-color="#27A59B"/>
-<stop offset="1" stop-color="#64D8A2"/>
+<stop stop-color="#00cc2e"/>
+<stop offset="1" stop-color="#5cff3d"/>
 </linearGradient>
 <linearGradient id="paint3_linear_2_15328" x1="39.5163" y1="133.432" x2="103.144" y2="188.55" gradientUnits="userSpaceOnUse">
-<stop stop-color="#27A59B"/>
-<stop offset="1" stop-color="#64D8A2"/>
+<stop stop-color="#00cc2e"/>
+<stop offset="1" stop-color="#5cff3d"/>
 </linearGradient>
 <linearGradient id="paint4_linear_2_15328" x1="313.955" y1="-215.22" x2="129.117" y2="-277.608" gradientUnits="userSpaceOnUse">
-<stop stop-color="#27A59B"/>
-<stop offset="1" stop-color="#64D8A2"/>
+<stop stop-color="#00cc2e"/>
+<stop offset="1" stop-color="#5cff3d"/>
 </linearGradient>
 <clipPath id="clip0_2_15328">
 <rect width="256" height="256" fill="white"/>

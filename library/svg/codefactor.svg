@@ -5,12 +5,12 @@
 <path d="M35.3012 29.4902C30.7283 29.4902 27.0197 33.2372 27.0197 37.8555C27.0197 42.4772 30.7283 46.2242 35.3012 46.2242H53.2098C57.7828 46.2242 61.4914 42.4772 61.4914 37.8589C61.4914 33.2372 57.7828 29.4937 53.2098 29.4937H35.3012V29.4902Z" fill="url(#paint1_linear_2_14682)"/>
 <defs>
 <linearGradient id="paint0_linear_2_14682" x1="27.0187" y1="8.36489" x2="74.9499" y2="8.36489" gradientUnits="userSpaceOnUse">
-<stop stop-color="#0AA1A5"/>
-<stop offset="1" stop-color="#50D690"/>
+<stop stop-color="#00af3a"/>
+<stop offset="1" stop-color="#56ff27"/>
 </linearGradient>
 <linearGradient id="paint1_linear_2_14682" x1="27.019" y1="37.8569" x2="61.4921" y2="37.8569" gradientUnits="userSpaceOnUse">
-<stop stop-color="#0AA1A5"/>
-<stop offset="1" stop-color="#50D690"/>
+<stop stop-color="#00af3a"/>
+<stop offset="1" stop-color="#56ff27"/>
 </linearGradient>
 </defs>
 </svg>

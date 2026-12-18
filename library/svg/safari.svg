@@ -165,8 +165,8 @@
 <stop offset="1" stop-color="white"/>
 </linearGradient>
 <radialGradient id="paint1_radial_2_14672" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(144.116 100.804) scale(140.006)">
-<stop stop-color="#2ABCE1"/>
-<stop offset="0.113629" stop-color="#2ABBE1"/>
+<stop stop-color="#0cff87"/>
+<stop offset="0.113629" stop-color="#0cff89"/>
 <stop offset="1" stop-color="#3375F8"/>
 </radialGradient>
 <linearGradient id="paint2_linear_2_14672" x1="126.499" y1="93.1068" x2="72.9635" y2="189.153" gradientUnits="userSpaceOnUse">

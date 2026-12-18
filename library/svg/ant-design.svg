@@ -8,11 +8,11 @@
 <defs>
 <linearGradient id="paint0_linear_2_14399" x1="117.89" y1="6.82796e-06" x2="224.627" y2="65.1831" gradientUnits="userSpaceOnUse">
 <stop stop-color="#4285EB"/>
-<stop offset="1" stop-color="#2EC7FF"/>
+<stop offset="1" stop-color="#2effa6"/>
 </linearGradient>
 <linearGradient id="paint1_linear_2_14399" x1="132.206" y1="-1.78296e-06" x2="79.4876" y2="272.464" gradientUnits="userSpaceOnUse">
-<stop stop-color="#29CDFF"/>
-<stop offset="0.378601" stop-color="#148EFF"/>
+<stop stop-color="#29ff9c"/>
+<stop offset="0.378601" stop-color="#14ffcd"/>
 <stop offset="1" stop-color="#0A60FF"/>
 </linearGradient>
 <linearGradient id="paint2_linear_2_14399" x1="236.335" y1="65.3894" x2="167.74" y2="172.666" gradientUnits="userSpaceOnUse">
