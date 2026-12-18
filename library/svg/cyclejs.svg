@@ -5,12 +5,12 @@
 </g>
 <defs>
 <linearGradient id="paint0_linear_2_14644" x1="74.7051" y1="254.953" x2="221.398" y2="0.918645" gradientUnits="userSpaceOnUse">
-<stop offset="0.4147" stop-color="#51D3D9"/>
+<stop offset="0.4147" stop-color="#2bff75"/>
 <stop offset="1" stop-color="#C8FF8C"/>
 </linearGradient>
 <linearGradient id="paint1_linear_2_14644" x1="213.754" y1="211.188" x2="263.258" y2="153.077" gradientUnits="userSpaceOnUse">
-<stop offset="0.4147" stop-color="#51D3D9"/>
-<stop offset="1" stop-color="#5A919B"/>
+<stop offset="0.4147" stop-color="#2bff75"/>
+<stop offset="1" stop-color="#42b376"/>
 </linearGradient>
 <clipPath id="clip0_2_14644">
 <rect width="256" height="256" fill="white"/>

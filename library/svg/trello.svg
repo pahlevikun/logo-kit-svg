@@ -6,8 +6,8 @@
 </g>
 <defs>
 <linearGradient id="paint0_linear_2_15594" x1="128" y1="0" x2="128" y2="256" gradientUnits="userSpaceOnUse">
-<stop stop-color="#0091E6"/>
-<stop offset="1" stop-color="#0079BF"/>
+<stop stop-color="#00e69b"/>
+<stop offset="1" stop-color="#00bf80"/>
 </linearGradient>
 <clipPath id="clip0_2_15594">
 <rect width="256" height="256" fill="white"/>

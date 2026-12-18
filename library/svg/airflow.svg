@@ -20,16 +20,16 @@
 <stop offset="1" stop-color="#006E00"/>
 </radialGradient>
 <radialGradient id="paint1_radial_2_14415" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(-110.728 21.3128) rotate(90) scale(102.4 122.998)">
-<stop stop-color="#56AFFD"/>
-<stop offset="1" stop-color="#04A3FF"/>
+<stop stop-color="#54ffd8"/>
+<stop offset="1" stop-color="#04ffad"/>
 </radialGradient>
 <radialGradient id="paint2_radial_2_14415" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(-100.568 -21.3132) rotate(180) scale(122.999 102.4)">
 <stop stop-color="#DF1F00"/>
 <stop offset="1" stop-color="#560D00"/>
 </radialGradient>
 <radialGradient id="paint3_radial_2_14415" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(102.568 -189.984) rotate(-90) scale(102.401 122.998)">
-<stop stop-color="#00FFFD"/>
-<stop offset="1" stop-color="#00DAFF"/>
+<stop stop-color="#00ff4c"/>
+<stop offset="1" stop-color="#00ff73"/>
 </radialGradient>
 <radialGradient id="paint4_radial_2_14415" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120.514 230.401) scale(58.6859 102.4)">
 <stop stop-color="#008200"/>
@@ -44,24 +44,24 @@
 <stop offset="1" stop-color="#4B0B00"/>
 </radialGradient>
 <radialGradient id="paint7_radial_2_14415" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(135.487 -228.4) rotate(-90) scale(102.399 58.6864)">
-<stop stop-color="#0090C4"/>
-<stop offset="1" stop-color="#005D8C"/>
+<stop stop-color="#00c470"/>
+<stop offset="1" stop-color="#008c5a"/>
 </radialGradient>
 <radialGradient id="paint8_radial_2_14415" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(71.6801 217.597) scale(61.44 90.4757)">
 <stop stop-color="#00CD1C"/>
-<stop offset="1" stop-color="#00E950"/>
+<stop offset="1" stop-color="#52e900"/>
 </radialGradient>
 <radialGradient id="paint9_radial_2_14415" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(-71.68 38.3997) rotate(90) scale(90.4756 61.44)">
 <stop stop-color="#B1C8FD"/>
-<stop offset="1" stop-color="#7EC3FD"/>
+<stop offset="1" stop-color="#7cffe0"/>
 </radialGradient>
 <radialGradient id="paint10_radial_2_14415" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(-182.32 -38.3996) rotate(180) scale(61.44 90.4757)">
 <stop stop-color="#E12A00"/>
 <stop offset="1" stop-color="#B62F00"/>
 </radialGradient>
 <radialGradient id="paint11_radial_2_14415" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(184.323 -215.6) rotate(-90) scale(90.4742 61.441)">
-<stop stop-color="#00B6DD"/>
-<stop offset="1" stop-color="#00FFFF"/>
+<stop stop-color="#00dd6a"/>
+<stop offset="1" stop-color="#00ff4e"/>
 </radialGradient>
 <clipPath id="clip0_2_14415">
 <rect width="256" height="256" fill="white"/>

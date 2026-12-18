@@ -8,24 +8,24 @@
 </g>
 <defs>
 <linearGradient id="paint0_linear_2_14630" x1="127.574" y1="-4.68787" x2="127.574" y2="421.275" gradientUnits="userSpaceOnUse">
-<stop stop-color="#002E3B"/>
-<stop offset="1" stop-color="#002639"/>
+<stop stop-color="#003b1f"/>
+<stop offset="1" stop-color="#003924"/>
 </linearGradient>
 <linearGradient id="paint1_linear_2_14630" x1="127.502" y1="-2.75729" x2="127.502" y2="421.037" gradientUnits="userSpaceOnUse">
-<stop stop-color="#002E3B"/>
-<stop offset="1" stop-color="#002639"/>
+<stop stop-color="#003b1f"/>
+<stop offset="1" stop-color="#003924"/>
 </linearGradient>
 <radialGradient id="paint2_radial_2_14630" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.1171 403.242) scale(377.233 280.312)">
-<stop stop-color="#00BC85"/>
-<stop offset="1" stop-color="#149D91"/>
+<stop stop-color="#00bc02"/>
+<stop offset="1" stop-color="#00b127"/>
 </radialGradient>
 <radialGradient id="paint3_radial_2_14630" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(147.303 -25.8513) scale(455.768 730.965)">
-<stop stop-color="#00BC85"/>
-<stop offset="1" stop-color="#149D91"/>
+<stop stop-color="#00bc02"/>
+<stop offset="1" stop-color="#00b127"/>
 </radialGradient>
 <radialGradient id="paint4_radial_2_14630" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(29.2414 -59.1534) scale(875.146 1029.65)">
-<stop stop-color="#004473"/>
-<stop offset="1" stop-color="#00345F"/>
+<stop stop-color="#007352"/>
+<stop offset="1" stop-color="#005f48"/>
 </radialGradient>
 <clipPath id="clip0_2_14630">
 <rect width="256" height="425" fill="white"/>
