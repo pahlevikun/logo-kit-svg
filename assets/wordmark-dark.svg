@@ -3,8 +3,7 @@
   <g transform="translate(36 52) scale(0.265)">  <g transform="translate(106 106) scale(0.586)">
     <defs><linearGradient id="sqg4d9a8f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#51c264"/><stop offset="1" stop-color="#279238"/></linearGradient></defs>
     <path class="pop" d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg4d9a8f)"/>
-    <clipPath id="plateclip740249"><path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z"/></clipPath><g clip-path="url(#plateclip740249)"><rect class="pop d2" x="-50" y="-36" width="100" height="72" rx="20" fill="#C8E88A" transform="translate(456 56) rotate(-45)"/></g>
-    <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
+        <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
     <g>
       <circle class="draw d3" cx="250" cy="280" r="104" fill="none" stroke="#ffffff" stroke-width="34" style="--l:655"/>
       <circle class="pop d4" cx="250" cy="280" r="34" fill="#ffffff"/>
