@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "image_profiles": {
+    "iphone-medium": {"sizes": [[1179,2556],[1206,2622],[2556,1179],[2622,1206]], "count": [1,10]},
+    "duo-outer": {"sizes": [[1398,2034],[2034,1398]], "count": [1,10]},
+    "duo-inner": {"sizes": [[2007,2853],[2853,2007]], "count": [1,10]},
+    "ipad-13": {"sizes": [[2064,2752],[2048,2732],[2752,2064],[2732,2048]], "count": [1,10]},
+    "watch-ultra": {"sizes": [[422,514]], "count": [1,10]},
+    "watch-series-12": {"sizes": [[416,496]], "count": [1,10]},
+    "watch-series-9": {"sizes": [[396,484]], "count": [1,10]},
+    "watch-series-6": {"sizes": [[368,448]], "count": [1,10]},
+    "watch-series-3": {"sizes": [[312,390]], "count": [1,10]},
+    "apple-universal": {"sizes": [[5244,2950]], "count": [1,1], "png_only": true},
+    "apple-header": {"sizes": [[3840,1646]], "count": [1,1], "png_only": true},
+    "apple-search": {"ratios": [[3,2]], "width": [1920,3840], "height": [1280,2560], "count": [1,1]},
+    "play-feature": {"sizes": [[1024,500]], "count": [1,1], "max_bytes": 8000000},
+    "play-phone": {"ratios": [[16,9],[9,16]], "side": [320,3840], "count": [2,8], "max_bytes": 8000000},
+    "play-foldable": {"ratios": [[1,1],[4,3],[3,4],[10,16],[16,10],[16,9],[9,16]], "side": [960,3840], "count": [3,8], "max_bytes": 8000000, "coverage": [[[1,1]],[[4,3]],[[10,16]]]},
+    "play-tablet-7": {"ratios": [[16,9],[9,16]], "side": [320,3840], "count": [1,8], "max_bytes": 8000000},
+    "play-tablet-10": {"ratios": [[16,9],[9,16]], "side": [1080,7680], "count": [1,8], "max_bytes": 8000000},
+    "play-desktop": {"ratios": [[16,9],[9,16]], "side": [1080,7680], "count": [4,8], "max_bytes": 8000000}
+  },
+  "video_profiles": {
+    "apple-iphone-preview": {"sizes": [[886,1920],[1920,886]], "duration": [15,30], "apple": true},
+    "apple-ipad-preview": {"sizes": [[1200,1600],[1600,1200]], "duration": [15,30], "apple": true},
+    "play-trailer": {"sizes": [[1920,1080]], "duration": [1,null]},
+    "youtube-1080p": {"sizes": [[1920,1080]], "duration": [1,null]},
+    "watch-promo": {"sizes": [[1080,1080]], "duration": [1,null]}
+  }
+}

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: duo-mix
+expected_outcome: |
+  A slot-by-slot production plan with provenance, preserved audio, Duo and Watch distinctions, explicit pending evidence, and a release folder layout.

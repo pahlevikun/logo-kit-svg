@@ -1,0 +1,4 @@
+interface:
+  display_name: "Store Release Kit"
+  short_description: "Build and verify app store release media"
+  default_prompt: "Use $store-release-kit to assemble a device-specific app release pack from my existing assets."
