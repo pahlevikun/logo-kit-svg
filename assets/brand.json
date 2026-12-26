@@ -1,0 +1,23 @@
+{
+  "product": "Logo Kit SVG",
+  "id": "logo-kit-svg",
+  "selection": "B",
+  "tagline": "From repo to logo",
+  "workflow": [
+    "Read",
+    "Draw",
+    "Export"
+  ],
+  "colors": [
+    "#69d68f",
+    "#208754",
+    "#163d34",
+    "#eef9ed"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "darkIconColors": [
+    "#294539",
+    "#152a27"
+  ]
+}
