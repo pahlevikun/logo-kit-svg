@@ -19,7 +19,7 @@ Companion for identity-only exploration: [logo-design-skill](https://github.com/
 | **explore** | “directions”, “concepts”, “three options”, empty brand | Stop after concept summary; require pick + kit tier |
 | **mark_only** | User supplies `assets/brand-mark.svg` | Skip concepting for column-1; still run kit + 4 assets |
 | **family** | “one theme”, “unify my icons”, many repos/roster/site catalog | Audit → family brief (grammar + metaphor table) → **one** checkpoint → batch per product |
-| **polish** | “polish this logo”, “keep the current mark”, approved/final asset supplied | Preserve mark geometry → three treatment options → user pick → export selected system |
+| **polish** | “polish this logo”, “keep the current mark” | Preserve defining geometry → compare treatments when undecided → export the approved treatment |
 
 Checkpoint rules: [references/process.md](references/process.md). **Base vs additional outputs:** [references/deliverables.md](references/deliverables.md). Kit tiers: [references/brand-kit-tiers.md](references/brand-kit-tiers.md). **Strategy, metaphor, visual mode, and board rhythm (before concepts; for any board):** [references/brand-strategy-and-board.md](references/brand-strategy-and-board.md). **Roster → audit → family grammar → batch:** [references/family-kit.md](references/family-kit.md). **Existing-mark polish, light/dark contrast, exploration galleries, motion checks, and README safety:** [references/family-polish-patterns.md](references/family-polish-patterns.md).
 
@@ -29,7 +29,7 @@ Full rules: [references/context-gathering.md](references/context-gathering.md).
 
 1. **Facts first** — Read `README.md`, theme files, and any path or URL the user gave (article, `CONTEXT.md`, ADR, internal doc). Grep for `--bg`, `--accent`, existing `assets/`. Large repo → run **`super-codebase-learner`**, then continue. **Approved-asset check:** if a `final/` folder, a user-named approved file, or a liked attachment exists, it outranks `assets/` drafts and `sample/` explorations for geometry, colour, copy, and animation — record the winning source in the brief ([references/brand-strategy-and-board.md](references/brand-strategy-and-board.md) §7).
 2. **Record citations** in [templates/logo-brief.md](templates/logo-brief.md) (source file per token, doc links). Missing facts → **unknown — looked, not found** — never guess hex or tagline.
-3. **Decisions second** — Only ask what facts cannot answer: kit tier, mode, concept pick, tone. One numbered question + **recommended answer** + why; wait (super-challenge-me cadence). When the user asks for a polish, treat the approved mark as fixed geometry and ask only for the treatment choice that cannot be inferred.
+3. **Decisions second** — Only ask what facts cannot answer: kit tier, mode, concept pick, tone. One numbered question + **recommended answer** + why; wait (super-challenge-me cadence). When the user asks for a polish, treat the approved mark as the baseline for its defining geometry and ask only for the treatment choice that cannot be inferred.
 4. **Escalate peers when stuck** (invoke the skill; do not reimplement it here):
    - Thin idea / no positioning → `super-challenge-me` **brainstorm**
    - Stress-test assumptions on a draft brief → **grill** or **grill-docs** if domain docs exist
@@ -86,7 +86,7 @@ Optional: if the thread will span sessions, summarize decisions in chat (wordmar
 ## Non-negotiable rules
 
 1. **Read real color tokens first** — [references/token-table.md](references/token-table.md); never invent a palette.
-2. **Controlled surfaces** — use the real `--bg` token as the anchor. A static, bounded gradient is allowed when it improves theme contrast or follows an approved family treatment. Keep gradients inside the tile or banner surface. Do not use scanline stripes, glow noise, or moving background sweeps.
+2. **Controlled surfaces** — use the real `--bg` token as the anchor. Keep the standard banner flat. For a themed polish or family treatment that calls for gradients, use distinct static fills for the banner and icon plate. Keep gradients inside the tile or banner surface. Do not use scanline stripes, glow noise, or moving background sweeps.
 3. **Always ship the base four in `assets/`** (additional kit files live in `assets/kit/` — see deliverables):
    - `assets/icon.svg` (`512×512`)
    - `assets/icon-animated.svg` (`512×512`, CSS only)
@@ -119,7 +119,7 @@ Document 3–5 clichés to avoid ([references/library-guide.md](references/libra
 
 ### 3. Concepts
 
-For **polish** mode, make three treatments of the approved mark before touching the active assets. Preserve the mark's recognizable geometry and compare each direction in light, dark, and monochrome at full size and small size. Wait for the user's direction choice before export.
+For **polish** mode, show treatments of the approved mark before touching active assets when the visual direction is undecided. Apply a requested or already selected treatment directly. Preserve the mark's recognizable geometry and compare each direction in light, dark, and monochrome at full size and small size. Get a direction choice before promoting an unresolved exploration.
 
 **Strategy first** (explore/full/board, or whenever positioning is not already settled): fill the strategy + core-metaphor fields in the brief and pick a visual mode per [references/brand-strategy-and-board.md](references/brand-strategy-and-board.md) §1–3 before generating ideas. Mode picks treatment, never colours.
 
@@ -233,7 +233,7 @@ Details: [references/xml-and-qa-gate.md](references/xml-and-qa-gate.md). **Read*
 
 - Context sources cited in brief; no invented palette, copy, contact, or legal name. Strategy + core metaphor recorded (explore/full/board); approved-asset source recorded, or `none — drafting fresh`.
 - **family** mode: `family-roster.json` + audit artifacts exist, every repo read (remote-only entries cloned or flagged), grammar + per-product metaphors approved at checkpoint, `family-board.svg` rendered and inspected, site icons exported — [references/family-kit.md](references/family-kit.md).
-- **polish** mode: the approved mark geometry is preserved, three treatment options were presented before export, and selected light/dark/monochrome previews were inspected — [references/family-polish-patterns.md](references/family-polish-patterns.md).
+- **polish** mode: the approved mark geometry is preserved, unresolved treatments were reviewed before export, and selected light/dark/monochrome previews were inspected — [references/family-polish-patterns.md](references/family-polish-patterns.md).
 - Board/presentation artifacts (when shipped) follow the rhythm and panel discipline in [references/brand-strategy-and-board.md](references/brand-strategy-and-board.md) §4; lockup taste checkpoint recorded when a secondary-word lockup was iterated.
 - Four assets pass `svg_audit_repo_logo.py` and visual PNG QA.
 - README contains `assets/logo-animated.svg` and `assets/icon.svg`.

@@ -51,3 +51,16 @@ A useful board shows the active mark, its light/dark pair, monochrome mark, word
 The Levidev Studio exploration kept the existing L made from two vertical bars and two horizontal bars. Three treatments were shown before selection. The selected treatment added rounded weight and a small layered shadow while preserving the four-bar silhouette. Light used paper, stone, and rose. Dark used a rose-derived plate and a separate dark stone banner surface. The result shipped static and animated icons, lockups, banners, platform exports, social cards, and a presentation board.
 
 Study the included examples under `examples/levidev-family/` for board rhythm and theme comparison. They are reference artifacts only. Rebuild the geometry from the current repo's tokens and approved assets.
+
+## Verify what ships
+
+| Surface | Check on the actual output |
+|---|---|
+| Review gallery | Open from disk and use theme, playback, and selection controls. Decode the visible images after each switch. Check narrow and wide layouts and links after extracting any ZIP. |
+| Motion | Observe visible geometry or paint changes at two or more meaningful times in a real browser, then repeat with reduced motion. A PNG export is a still. |
+| Platform PNGs | Open the shipped files and compare pixel dimensions and color mode to the platform manifest. For example, an iOS marketing asset must be opaque RGB, and smaller slots must not inherit the source render's 1024-pixel dimensions. |
+| README | Compare the pre-edit and post-edit text outside the requested embed. For an absent README, verify the new copy against product facts. |
+
+When maintaining these checks, rerun them on the current assets first. Prove a changed check can fail on a scratch copy, for example by giving a platform slot the wrong size or using identical icon and banner gradient stops. Record coverage and gaps. These are bounded artifact and browser checks.
+
+The studio case separated three stages: the first lab explored product metaphors and motion, the second compared A/B against the existing marks and kept legacy selections, and the kit catalog exported the selected variants. In the studio-only review, the layered four-bar L was selected, then recolored in the original palette. The final banner used separate plate and surface gradients after a visual review exposed the blending. Follow the target's own font rules. The portfolio used Lekuk with Fraunces support, while the studio lockup used Lekuk throughout.
