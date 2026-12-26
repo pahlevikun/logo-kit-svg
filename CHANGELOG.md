@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0 — 2026-12-26
+
+- Add the `store-release-kit` companion skill for store screenshots, previews, release media and verification.
+- Bundle the Wellness Log Daylight case study, contracts, samples, source layout and evaluation cases.
+- Add media validation and bounded foldable coverage checks.
+
 ## Unreleased
 
 ## 1.2.0 — 2026-12-26
