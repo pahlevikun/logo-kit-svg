@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "assets": [
+    {"file": "iphone-medium-today.png", "profile": "iphone-medium", "set": "en-6.3-portrait"},
+    {"file": "duo-outer-today.png", "profile": "duo-outer", "set": "en-outer-portrait"},
+    {"file": "duo-inner-today.png", "profile": "duo-inner", "set": "en-inner-landscape"},
+    {"file": "ipad-trends.png", "profile": "ipad-13", "set": "en-portrait"},
+    {"file": "watch-ultra.png", "profile": "watch-ultra", "set": "en-portrait"},
+    {"file": "play-feature.png", "profile": "play-feature", "set": "en"},
+    {"file": "apple-header.png", "profile": "apple-header", "set": "en"},
+    {"file": "foldable-open-square.png", "profile": "play-foldable", "set": "en-native"},
+    {"file": "foldable-open-four-three.png", "profile": "play-foldable", "set": "en-native"},
+    {"file": "foldable-closed.png", "profile": "play-foldable", "set": "en-native"}
+  ]
+}

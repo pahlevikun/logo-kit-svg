@@ -10,6 +10,17 @@ For identity-only brainstorming without the fixed 904×256 README blueprint, see
 
 First production run: [ApplyDiff](https://github.com/pahlevikun/applydiff) (git diff for your CV). The session asked for plain + animated brand assets; it ended with four files and a visual QA gate.
 
+## Skills in this repository
+
+| Skill | Use it for |
+| --- | --- |
+| [logo-kit-svg](SKILL.md) | SVG identity, static and animated icons and banners, logo kits, and README embeds |
+| [store-release-kit](store-release-kit/SKILL.md) | App Store, Google Play, and YouTube release assets, device-specific media, and local verification |
+
+The root skill keeps its existing installation path. Discover both skills with `npx skills add pahlevikun/logo-kit-svg --list --full-depth`. Install the companion with `npx skills add pahlevikun/logo-kit-svg --full-depth --skill store-release-kit`. From a clone, `npx skills add ./store-release-kit` also installs just the companion.
+
+The companion includes a [Daylight case study](store-release-kit/references/daylight-case.md), [samples](store-release-kit/references/samples.md), and [verification commands](store-release-kit/references/verification.md).
+
 ## Install
 
 Install with a compatible agent-skills CLI (`npx skills add`, and similar):

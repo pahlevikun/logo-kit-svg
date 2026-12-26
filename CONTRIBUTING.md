@@ -38,6 +38,10 @@ All three must pass before you open a pull request.
 | Install docs / file tree | [README.md](README.md) |
 | Skill self-brand (four SVGs + kit) | [examples/logo-kit-svg/](examples/logo-kit-svg/) only — no root `assets/` |
 
+## Store Release Kit
+
+Keep media workflow, contracts, examples and checks under [store-release-kit/](store-release-kit/SKILL.md). For contract changes, run the bounded check and its negative control from [verification](store-release-kit/references/verification.md). With FFmpeg installed, verify the bundled example manifest before opening a PR.
+
 ## Reference library
 
 ```bash

@@ -1,0 +1,12 @@
+{
+  "name": "logo-kit-svg",
+  "description": "SVG brand identity and a companion workflow for app store screenshots, previews, and release media.",
+  "version": "1.2.0",
+  "skills": [
+    "./",
+    "./store-release-kit/"
+  ],
+  "author": {
+    "name": "pahlevikun"
+  }
+}
