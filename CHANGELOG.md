@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 1.2.0 — 2026-12-26
+
+- Add existing-mark polish workflow, theme and gradient guidance, and Levidev family examples.
+- Preserve README documentation during branding updates and restore the full installation guide.
+- Fix cross-drive social-card references on Windows and pin CI runners for Python 3.9.
+
 ---
 
 ## 1.1.0 — 2026-11-07
