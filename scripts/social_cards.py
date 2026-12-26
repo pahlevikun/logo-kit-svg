@@ -28,7 +28,10 @@ CARD_SPECS: dict[str, tuple[int, int, str]] = {
 
 
 def _rel_href(path: Path, base: Path) -> str:
-    rel = os.path.relpath(path.resolve(), base.resolve())
+    try:
+        rel = os.path.relpath(path.resolve(), base.resolve())
+    except ValueError:
+        return html.escape(path.resolve().as_uri())
     return html.escape(rel.replace("\\", "/"))
 
 
